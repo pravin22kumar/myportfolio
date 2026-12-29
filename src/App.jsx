@@ -49,9 +49,16 @@ export default function App() {
     {
       title: "Renewaly",
       badge: "Intern Project",
-      description: "Spearheaded frontend UI for a centralized FinOps platform. Built interactive dashboards for real-time cloud cost tracking and multi-tenant management.",
-      tech: ["React.js", "Tailwind CSS", "UI/UX"],
+      description: "Built a multi-tenant cloud cost optimization platform for managing subscriptions, billing, resources, and FinOps analytics across AWS and Microsoft Azure.",
+      tech: ["React.js", "Python", "Flask", "PostgreSQL"],
       link: "" // Removed link for company secrets
+    },
+    {
+      title: "StepOut2Play",
+      badge: "Sports Platform",
+      description: "Created responsive event discovery and sports platform experiences, including registration, player profiles, media previews, timezone handling, and admin participant tools.",
+      tech: ["React.js", "Tailwind CSS", "UI/UX"],
+      link: ""
     },
     {
       title: "VIZORA",
@@ -147,7 +154,7 @@ export default function App() {
               View My Work
               <ArrowRight size={18} />
             </a>
-            <a href="https://agno.blob.core.windows.net/dream-images/Resume.pdf" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white text-slate-900 border border-slate-200 hover:border-slate-300 hover:bg-slate-50 font-medium transition-all flex items-center justify-center gap-2 shadow-sm">
+            <a href="/Pravin_Resume.pdf" download="Pravin_Kumar_A_Resume.pdf" className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white text-slate-900 border border-slate-200 hover:border-slate-300 hover:bg-slate-50 font-medium transition-all flex items-center justify-center gap-2 shadow-sm">
               <Download size={18} className="text-slate-400" />
               <span>Resume PDF</span>
             </a>
@@ -175,7 +182,7 @@ export default function App() {
                 About Me
               </h2>
               <p className="text-lg text-slate-600 font-light leading-relaxed mb-6">
-                I am a passionate developer specializing in building scalable, AI-powered web applications and extracting insights from complex datasets. Currently pursuing my B.Tech in CSE (Data Science) at Kalasalingam Academy.
+                I am a full-stack developer specializing in building scalable, AI-powered web applications and extracting insights from complex datasets. I completed my B.Tech in CSE (Data Science) at Kalasalingam Academy and my software development internship at AgilizTech.
               </p>
               <p className="text-lg text-slate-600 font-light leading-relaxed">
                 I thrive at the intersection of frontend architecture and analytics, focusing on writing clean code and designing intuitive user interfaces that solve real-world problems.
@@ -256,7 +263,7 @@ export default function App() {
               
               <div className="relative pl-6 border-l-2 border-slate-100">
                 <div className="absolute -left-[9px] top-2 w-4 h-4 rounded-full border-4 border-white bg-indigo-500 shadow-sm"></div>
-                <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest mb-1 block">07/2025 - Present</span>
+                <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest mb-1 block">07/2025 - 10/31/2026</span>
                 <h3 className="text-xl font-bold text-slate-900">Software Development Intern</h3>
                 <p className="text-sm text-slate-500 mb-6 font-medium">Agiliz Tech • Madurai, India</p>
                 
@@ -265,6 +272,13 @@ export default function App() {
                   <li className="flex items-start"><span className="mr-3 text-indigo-400 font-bold">·</span> Built responsive React.js dashboards to visualize cost anomalies.</li>
                   <li className="flex items-start"><span className="mr-3 text-indigo-400 font-bold">·</span> Contributed to AI-driven workflows improving intelligent decision flows.</li>
                 </ul>
+
+                <div className="mt-8 pt-8 border-t border-slate-100 relative">
+                  <div className="absolute -left-[9px] top-10 w-4 h-4 rounded-full border-4 border-white bg-indigo-300 shadow-sm"></div>
+                  <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest mb-1 block">05/2026 - Present</span>
+                  <h3 className="text-lg font-bold text-slate-900">Software Development Trainee</h3>
+                  <p className="text-sm text-slate-500 mt-2">Building cloud management, billing, RBAC, authentication, and financial dashboard applications with React.js, Python, Flask, PostgreSQL, and REST APIs.</p>
+                </div>
               </div>
             </div>
 
@@ -277,11 +291,11 @@ export default function App() {
               
               <div className="relative pl-6 border-l-2 border-slate-100 mb-10">
                 <div className="absolute -left-[9px] top-2 w-4 h-4 rounded-full border-4 border-white bg-cyan-500 shadow-sm"></div>
-                <span className="text-xs font-bold text-cyan-600 uppercase tracking-widest mb-1 block">2022 - Present</span>
+                <span className="text-xs font-bold text-cyan-600 uppercase tracking-widest mb-1 block">2022 - 2026</span>
                 <h3 className="text-xl font-bold text-slate-900">B.Tech CSE (Data Science)</h3>
                 <p className="text-sm text-slate-500 mt-1">Kalasalingam Academy</p>
                 <div className="mt-4 inline-block px-4 py-1.5 rounded-full bg-cyan-50 text-cyan-700 text-sm font-bold border border-cyan-100">
-                  CGPA: 7.69
+                  CGPA: 7.83
                 </div>
               </div>
 
